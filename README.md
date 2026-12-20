@@ -101,3 +101,8 @@ builder creates source-only archives with an embedded SHA-256 manifest.
 
 Only original tools, tests and research documentation belong in this repository.
 Game ISOs, ROMs, extracted executables/resources and private transfers stay outside it.
+
+## Community
+
+- Discord server: https://discord.gg/kxjXMva2NG
+- Discord: unosdoppleganger
