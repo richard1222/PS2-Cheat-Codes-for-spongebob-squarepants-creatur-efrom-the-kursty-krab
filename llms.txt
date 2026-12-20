@@ -1,0 +1,16 @@
+# SpongeBob Creature from the Krusty Krab PS2 Debug Research and Toolkit
+
+> Research into recovering PS2 debug menu/developer features with original Python analysis tools. Current status: no working PS2 debug menu or finished debug ISO; v1.1.0 toolkit provides read-only scanners. extracted_files_list.txt flagged for owner review, not deleted. Agent entry point: read README.md for full content and credits, AGENTS.md for working rules, and this file for the map. Hardware-test status is only what README/docs explicitly state; never claim untested builds work.
+
+## Start here
+
+- [README.md](README.md): full project description, instructions, status and credits
+- [AGENTS.md](AGENTS.md): rules for scanning/coding agents working in this repo
+- [docs](docs): repository path
+- [tools](tools): repository path
+- [research](research): repository path
+- [tests](tests): repository path
+
+## Optional
+
+- [GitHub repository](https://github.com/richard1222/PS2-Cheat-Codes-for-spongebob-squarepants-creatur-efrom-the-kursty-krab): source, issues and releases
